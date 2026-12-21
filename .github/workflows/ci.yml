@@ -16,3 +16,5 @@ jobs:
 
       - name: Run tests
         run: echo "Running tests successfully"
+name: Run tests
+  run: exit 1
